@@ -1,0 +1,14 @@
+# Optional local vision environment for VaM Manager person detection.
+# Install into the Python interpreter selected in Settings -> Person detection.
+torch>=2.2
+torchvision>=0.17
+ultralytics==8.1.0
+transformers==4.51.0
+accelerate==1.8.1
+# MiVOLO v2 的 create_timm_model 依赖 timm 0.8 的私有 API，不能升级到 0.9/1.x。
+timm==0.8.13.dev0
+omegaconf>=2.3
+opencv-python-headless>=4.8
+numpy>=1.26
+Pillow>=10.0
+huggingface_hub>=0.28
