@@ -1,0 +1,15 @@
+node_modules/
+dist/
+release/
+.workbuddy/
+src-tauri/target/
+src-tauri/gen/schemas/
+.qoder-office-docx-locks/
+.qoder-office-xlsx-locks/
+*.log
+*.exe
+.DS_Store
+Thumbs.db
+desktop.ini
+scripts/__pycache__/
+.screenshots/
