@@ -1,6 +1,6 @@
 [package]
 name = "vam-manager"
-version = "0.1.0"
+version = "0.1.1"
 description = "VaM 资源管理器"
 authors = ["VaM Manager"]
 edition = "2021"

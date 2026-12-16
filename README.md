@@ -199,4 +199,4 @@ npm run tauri build
 - [VaM 预设加载机制笔记](docs/vam-preset-internals.md)
 - [需求与功能范围](docs/requirements.md)
 
-当前版本：**0.1.0**。
+当前版本：**0.1.1**。
